@@ -58,7 +58,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         {text: 'تغطیة ضد كسر الزجاج والحرائق والسرقة', price: '150 ريال'},
         {text: 'تغطية الكوارث الطبيعية', price: '100 ريال'}
       ]
-    }
+    },
     {
       company: 'المتحدة للتأمين التعاوني', logo: '/index_files/UCA.svg', price: '1,305', rating: 5,
       features: [
