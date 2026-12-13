@@ -21,11 +21,11 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
 
   const offers = [
     {
-      company: 'الصقر للتأمين', logo: '/index_files/Sagr.svg', price: '127.41', rating: 4,
+      company: 'الصقر للتأمين', logo: '/index_files/Sagr.svg', price: '470.30', rating: 4,
       features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
     },
     {
-      company: 'الخليجية العامة', logo: '/index_files/GGI.svg', price: '300.74', rating: 3,
+      company: 'الخليجية العامة', logo: '/index_files/GGI.svg', price: '1,030', rating: 3,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '40 ريال'},
@@ -34,15 +34,15 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'إتحاد الخليج للتأمين التعاوني ', logo: '/index_files/GulfUnion.svg', price: '300.65', rating: 5,
+      company: 'إتحاد الخليج للتأمين التعاوني ', logo: '/index_files/GulfUnion.svg', price: '450.65', rating: 5,
       features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
     },
     {
-      company: 'ليفا للتأمين', logo: '/index_files/Alalamiya.svg', price: '371.30', rating: 4,
+      company: 'ليفا للتأمين', logo: '/index_files/Alalamiya.svg', price: '830.5', rating: 4,
       features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
     },
     {
-      company: 'العربية للتأمين', logo: '/index_files/AICC.svg', price: '401.79', rating: 5,
+      company: 'العربية للتأمين', logo: '/index_files/AICC.svg', price: '551.79', rating: 5,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '50 ريال'},
@@ -50,7 +50,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'تكافل الراجحي', logo: '/index_files/AlRajhi.svg', price: '318.70', rating: 4,
+      company: 'تكافل الراجحي', logo: '/index_files/AlRajhi.svg', price: '750.6', rating: 4,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'تغطية الحوادث الشخصية للسائق و الركاب', price: '50 ريال'},
@@ -58,18 +58,9 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
         {text: 'تغطیة ضد كسر الزجاج والحرائق والسرقة', price: '150 ريال'},
         {text: 'تغطية الكوارث الطبيعية', price: '100 ريال'}
       ]
-    },
+    }
     {
-      company: 'تكافل الراجحي', logo: '/index_files/AlRajhi.svg', price: '394.70', rating: 3,
-      features: [
-        {text: 'مسؤلية الطرف الثالث', price: 'مشمول'},
-        {text: 'إعفاء من نسبة استهلاك قطع الغيار', price: 'مشمول'},
-        {text: 'تكاليف حالات الطوارئ الطبية', price: 'مشمول'},
-        {text: 'سرعة رفع المطالبة', price: 'ميزه'}
-      ]
-    },
-    {
-      company: 'المتحدة للتأمين التعاوني', logo: '/index_files/UCA.svg', price: '360.52', rating: 5,
+      company: 'المتحدة للتأمين التعاوني', logo: '/index_files/UCA.svg', price: '1,305', rating: 5,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'المساعدة على الطريق', price: 'مشمول'},
@@ -78,30 +69,22 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'ولاء', logo: '/index_files/Walaa.svg', price: '423.93', rating: 4,
+      company: 'ولاء', logo: '/index_files/Walaa.svg', price: '680.9', rating: 4,
       features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
     },
     {
-      company: 'ميدغلف', logo: '/index_files/MedGulf.svg', price: '348.08', rating: 3,
+      company: 'ميدغلف', logo: '/index_files/MedGulf.svg', price: '710.5', rating: 3,
       features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
     },
     {
-      company: 'الاتحاد', logo: '/index_files/TUIC.svg', price: '283.11', rating: 4,
+      company: 'الاتحاد', logo: '/index_files/TUIC.svg', price: '1,190', rating: 4,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '50 ريال'}
       ]
     },
     {
-      company: 'التعاونية', logo: '/index_files/Tawuniya.svg', price: '360.75', rating: 5,
-      features: [
-        {text: 'تغطية شاملة حتى 10,000 ريال سعودى', price: 'مشمول'},
-        {text: 'الحوادث الشخصية للسائق فقط', price: '60 ريال'},
-        {text: 'الحوادث الشخصية للسائق والركاب', price: '120 ريال'}
-      ]
-    },
-    {
-      company: 'التعاونية', logo: '/index_files/Tawuniya.svg', price: '460.75', rating: 4,
+      company: 'التعاونية', logo: '/index_files/Tawuniya.svg', price: '800.10', rating: 4,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'الحوادث الشخصية للسائق فقط', price: '60 ريال'},
@@ -110,7 +93,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'أمانة', logo: '/index_files/Amana.svg', price: '500.73', rating: 3,
+      company: 'أمانة', logo: '/index_files/Amana.svg', price: '610.75', rating: 3,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'الوفاة والإصابة الجسدية والمصاريف الطبية', price: '50 ريال'},
@@ -118,7 +101,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'الدرع العربي للتأمين', logo: '/index_files/ArabianShield.svg', price: '302.50', rating: 4,
+      company: 'الدرع العربي للتأمين', logo: '/index_files/ArabianShield.svg', price: '544.7', rating: 4,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '60 ريال'},
@@ -127,31 +110,7 @@ const ThirdPartyOffers = ({ loading, setLoading }) => {
       ]
     },
     {
-      company: 'بروج للتأمين التعاوني', logo: '/index_files/Buruj.svg', price: '362.93', rating: 4,
-      features: [
-        {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
-        {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '70 ريال'},
-        {text: 'تغطية الحوادث الشخصية للركاب فقط', price: '150 ريال'}
-      ]
-    },
-    {
-      company: 'سلامة للتأمين التعاوني', logo: '/index_files/Salama.svg', price: '280.28', rating: 5,
-      features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
-    },
-    {
-      company: 'اليانز السعودي الفرنسي', logo: '/index_files/Allianz.svg', price: '478.22', rating: 3,
-      features: [{text: 'المسؤولية المدنية تجاه الغير بحد أقصى 10,000,000 ريال', price: 'مشمول'}]
-    },
-    {
-      company: 'اسيج التأمين', logo: '/index_files/ACIG.svg', price: '359.80', rating: 4,
-      features: [
-        {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
-        {text: 'تغطية الحوادث الشخصية للسائق فقط', price: '60 ريال'},
-        {text: 'تغطية الحوادث الشخصية للسائق والركاب', price: '150 ريال'}
-      ]
-    },
-    {
-      company: 'GiG', logo: '/index_files/AXA.svg', price: '297.47', rating: 5,
+      company: 'GiG', logo: '/index_files/AXA.svg', price: '900.20', rating: 5,
       features: [
         {text: 'المسؤولية المدنية تجاه الغير', price: 'مشمول'},
         {text: 'الإصابة الجسدية وتلف ممتلكات الغير', price: 'مشمول'},
